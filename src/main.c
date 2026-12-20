@@ -290,10 +290,10 @@ INT_PTR CALLBACK DlgProc (
 			_app_printdate (hwnd, &system_time);
 
 			// set control tip
-			htip = _r_ctrl_createtip (hwnd);
+			htip = _r_tooltip_create (hwnd);
 
 			if (htip)
-				_r_ctrl_settiptext (htip, hwnd, IDC_CURRENT, LPSTR_TEXTCALLBACK);
+				_r_tooltip_settext (htip, hwnd, IDC_CURRENT, LPSTR_TEXTCALLBACK);
 
 			// initialize layout manager
 			_r_layout_initializemanager (&layout_manager, hwnd);
